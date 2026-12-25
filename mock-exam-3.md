@@ -5,7 +5,7 @@ The third and final timed practice exam, with fifteen more questions that appear
 **How to take it.** 15 questions, 30 minutes, closed book: no notes, no documentation, no Claude. Answer every question, since unanswered items score zero. Flag anything you are unsure of and return to it. Score yourself with the [key](#answer-key) and the [readiness table](#interpreting-your-score) afterwards.
 
 > [!TIP]
-> Stuck on a question afterwards? The [prompts for studying with Claude](../guide/prompts.md) include one for working through a question you got wrong, and one for drilling a whole domain.
+> Stuck on a question afterwards? Use the [study notes](notes.md) to identify the domain, then explain the missed rationale in your own words before trying another question.
 
 ---
 
@@ -153,4 +153,4 @@ Tally your misses by domain using the key above; two or more misses in one domai
 
 ---
 
-Written by the maintainer for self-assessment. [Study guide](README.md) · [Study notes](notes.md) · [Mock 1](mock-exam-1.md) · [Mock 2](mock-exam-2.md) · [Practice questions](practice-questions.md) · [Repository index](../README.md)
+Written by the maintainer for self-assessment. [Study guide](README.md) · [Study notes](notes.md) · [Mock 1](mock-exam-1.md) · [Mock 2](mock-exam-2.md) · [Practice questions](practice-questions.md) · [Repository index](README.md)

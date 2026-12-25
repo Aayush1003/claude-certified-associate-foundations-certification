@@ -13,7 +13,7 @@ This page condenses the official exam guide and program pages. The [exam guide](
 | Time limit | 120 minutes, with about 135 minutes of total seat time |
 | Delivery | Pearson VUE, online proctored or at a test center |
 | Passing score | 720 on a scaled range of 100 to 1,000 |
-| Fee | 99 USD, before any [partner-tier discount](../guide/faq.md#pricing-and-discounts) |
+| Fee | 99 USD, before any partner-tier discount shown on the Partner Academy page |
 | Validity | 12 months from the date you earn it |
 | Prerequisites | None. No course is required |
 | Language | English |
@@ -26,7 +26,7 @@ The certification is intended for professionals who use Claude as a productivity
 
 For lesson-by-lesson preparation, use the original [course study material](study-material/README.md), organized around the eight prep-course modules.
 
-It is not intended for software developers building against APIs or designing agentic systems. That scope belongs to the [Developer](../developer-foundations/README.md) and [Architect](../architect-foundations/README.md) certifications.
+It is not intended for software developers building against APIs or designing agentic systems. That scope belongs to the Claude Developer and Architect certifications.
 
 ## Recommended experience
 
@@ -76,10 +76,10 @@ Summary of what each domain tests. The full objective lists are in section 6 of 
 | Document | Local copy | Source |
 | --- | --- | --- |
 | Exam guide | [PDF](exam-guide.pdf) | [Partner Academy certifications page](https://anthropic-partners.skilljar.com/page/partner-certifications) |
-| Exam policy | [PDF](../guide/anthropic-certification-exam-policy.pdf) | Same page |
-| Terms and conditions | [PDF](../guide/certification-terms-and-conditions.pdf) | Same page |
+| Exam policy | Official policy on the Partner Academy page | [Partner Academy certifications page](https://anthropic-partners.skilljar.com/page/partner-certifications) |
+| Terms and conditions | Official terms on the Partner Academy page | [Partner Academy certifications page](https://anthropic-partners.skilljar.com/page/partner-certifications) |
 
-Registration: [Claude Certified Associate – Foundations Certification](https://anthropic-partners.skilljar.com/claude-certified-associate-foundations-certification). Prep courses: [Associate – Foundations prep path](https://anthropic-partners.skilljar.com/path/claude-certified-associate-foundations) (8 courses). The registration process itself is described in [Registration and scheduling](../guide/registration.md).
+Registration: [Claude Certified Associate – Foundations Certification](https://anthropic-partners.skilljar.com/claude-certified-associate-foundations-certification). Prep courses: [Associate – Foundations prep path](https://anthropic-partners.skilljar.com/path/claude-certified-associate-foundations) (8 courses).
 
 ## Preparing
 
@@ -93,6 +93,33 @@ Suggested order of work:
 4. Review the Anthropic documentation for Projects, Artifacts, Memory, and Skills.
 5. Work the three sample questions in section 8 of the exam guide and read the rationale for each answer, including why the wrong options are wrong.
 
+## 7-day readiness plan
+
+Use this short plan after you have covered the material once:
+
+| Day | Work |
+| --- | --- |
+| 1 | Review the blueprint and recall the seven domain weights from memory. |
+| 2 | Drill output evaluation: verify claims, find omissions, and decide when human review is required. |
+| 3 | Practice prompting and model selection with realistic tasks of different cost, urgency, and complexity. |
+| 4 | Build or walk through a recurring workflow, including Project instructions, maintained knowledge, and escalation points. |
+| 5 | Review governance scenarios for privacy, fairness, accountability, policy, and consequential decisions. |
+| 6 | Take mock exam 1, review every miss by domain, then revise the weakest two domains. |
+| 7 | Take mock exams 2 and 3 under timed, closed-book conditions; stop studying if you are consistently comfortable with the rationales. |
+
+## Final readiness checklist
+
+- I can explain the 21%, 16%, 15%, and 14% domain priorities and identify the smaller domains.
+- I can distinguish shared Project instructions and knowledge from one-off prompt details.
+- I can choose the smallest sufficient model after identifying cost, speed, quality, and context constraints.
+- I can verify specific and consequential claims against a source of record.
+- I can identify omissions, bias, stale knowledge, and unsupported recommendations.
+- I can place human review at consequential or regulated boundaries.
+- I can minimize sensitive data and recognize that a prompt is not a technical control.
+- I can diagnose a change before rewriting a prompt or switching models.
+- I can define a bounded first step for a new Claude-supported workflow.
+- I have taken all three mocks once without notes and can explain why each missed answer was wrong.
+
 Points that commonly surprise candidates, all drawn from the official documents:
 
 - Output Evaluation and Validation is the largest domain at 21%. Prompting is only 14%.
@@ -102,10 +129,8 @@ Points that commonly surprise candidates, all drawn from the official documents:
 
 ## Related certifications
 
-- [Claude Certified Developer – Foundations](../developer-foundations/README.md), for engineers who build with the API, Claude Code, and MCP
-- [Claude Certified Architect – Foundations](../architect-foundations/README.md), for practitioners who design solutions and weigh implementation tradeoffs
-- [Claude Certified Architect – Professional](../architect-professional/README.md), for architects who govern production systems at enterprise scale
+- The Claude Developer and Architect certifications are for technical API, MCP, code, and solution-architecture work beyond this Foundations exam.
 
 ---
 
-Facts last verified against the official sources on 2026-08-27. [Repository index](../README.md)
+Repository review updated 2026-12-25. Use the local [exam guide](exam-guide.pdf) and current Partner Academy pages as the authoritative sources. [Repository index](README.md)

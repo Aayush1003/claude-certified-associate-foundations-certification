@@ -1,6 +1,6 @@
 # Practice questions: Associate – Foundations
 
-Thirty-five original practice questions written for this repository against the public [exam blueprint](README.md#skills-measured), in the official item style: scenario-based, one best answer, distractors that fail the stated constraint. They are unofficial practice aids, not items from the live exam, which is covered by a non-disclosure agreement. Coverage follows the domain weights. For unlimited practice, use [Practice with Claude](../guide/practice.md).
+Forty-five original practice questions written for this repository against the public [exam blueprint](README.md#skills-measured), in the official item style: scenario-based, one best answer, distractors that fail the stated constraint. They are unofficial practice aids, not items from the live exam, which is covered by a non-disclosure agreement. Coverage follows the domain weights.
 
 **1. Output Evaluation and Validation.** Claude summarizes a vendor contract for you and states that the termination clause requires 60 days' notice, citing section 14.2. You are about to send the summary to your legal team. What should you do first?
 
@@ -459,4 +459,136 @@ Thirty-five original practice questions written for this repository against the 
 
 ---
 
-These questions are the maintainer's original work for self-assessment. [Study guide](README.md) · [Study notes](notes.md) · [Mock exam](mock-exam-1.md) · [Repository index](../README.md)
+**36. Output Evaluation and Validation.** An output contains a strong executive summary but omits a stated limitation in the source. What is the best judgment?
+
+- A. The summary is usable because it is positive
+- B. The summary is incomplete and must be revised or routed for review
+- C. The limitation can remain omitted if the audience is senior
+- D. A disclaimer makes the omission acceptable
+
+<details><summary>Answer and rationale</summary>
+
+**B.** Material omissions are failures even when the text that remains is accurate. Audience level (C), tone (A), and disclaimers (D) do not restore missing information.
+
+</details>
+
+**37. Prompting and Task Execution.** A legal team wants Claude to compare two drafts. Which prompt detail is most important?
+
+- A. Ask Claude to be confident
+- B. Identify the source drafts and the exact comparison criteria
+- C. Ask Claude to use formal language
+- D. Request a long response
+
+<details><summary>Answer and rationale</summary>
+
+**B.** The authoritative inputs and criteria define the requested judgment. Confidence (A), tone (C), and length (D) do not tell the model what difference matters.
+
+</details>
+
+**38. Product and Model Selection.** A single report must be analyzed repeatedly by a team over several weeks. What is usually the best durable setup?
+
+- A. Paste the report into a new chat for each person
+- B. Use only the largest available model
+- C. Store the relevant report and recurring instructions in a managed Project
+- D. Connect the report to a custom production system before the need is clear
+
+<details><summary>Answer and rationale</summary>
+
+**C.** Recurring shared context belongs in a maintained Project. Repeated pasting (A) creates drift, the largest model (B) may overspend, and premature integration (D) adds technical scope without evidence.
+
+</details>
+
+**39. Workflow Integration and Solution Design.** A proposed Claude workflow is faster but gives no one responsibility for approving a final customer message. What is missing?
+
+- A. A shorter prompt
+- B. A clearer success metric
+- C. An accountable human review step
+- D. A larger model
+
+<details><summary>Answer and rationale</summary>
+
+**C.** External output needs an owner and review boundary. Prompt length (A), metrics (B), and model choice (D) do not assign accountability.
+
+</details>
+
+**40. Configuration and Knowledge Management.** A Project contains several versions of the same policy. What should be done before it is used for important work?
+
+- A. Tell the model to prefer the newest version
+- B. Remove duplicates and preserve only the authoritative current version
+- C. Add an even newer document
+- D. Instruct users to judge the conflict themselves
+
+<details><summary>Answer and rationale</summary>
+
+**B.** Conflicting versions undermine retrieval and can mix superseded rules into answers. A prompt instruction (A), another upload (C), or user guesswork (D) leaves the source set ambiguous.
+
+</details>
+
+**41. Governance, Risk, and Responsible Use.** A manager asks an assistant to rank job candidates using broad personality traits. What is the best response?
+
+- A. Proceed if the traits are useful
+- B. Use the traits but hide the candidates' names
+- C. Escalate and apply organization policy for an employment decision
+- D. Ask Claude to provide a confident ranking
+
+<details><summary>Answer and rationale</summary>
+
+**C.** Employment decisions can affect people and require accountable, policy-compliant judgment. Hiding names (B) does not remove bias or authority problems; proceeding (A) or confidence (D) is insufficient.
+
+</details>
+
+**42. Troubleshooting and Optimization.** A prompt worked last month but now misses a required field. The same prompt and model are used. What should be checked first?
+
+- A. The input document and Project knowledge
+- B. The speed of the network
+- C. The current account password
+- D. A larger model
+
+<details><summary>Answer and rationale</summary>
+
+**A.** Inputs or configuration changed are the likeliest explanation when the request and model did not. Network, credentials, and model size do not explain a missing field in the output itself without evidence.
+
+</details>
+
+**43. Output Evaluation and Validation.** A model presents an answer with polished citations, but the citations cannot be opened. What should happen?
+
+- A. Credit the answer because citations look complete
+- B. Treat the citations as unverified and check the underlying source independently
+- C. Ask the model whether it is confident
+- D. Remove only the citation labels
+
+<details><summary>Answer and rationale</summary>
+
+**B.** Presentation does not establish provenance or accuracy. Self-reported confidence (C), appearance (A), or deleting labels (D) cannot validate the claim.
+
+</details>
+
+**44. Prompting and Task Execution.** A request combines analysis, drafting, approval, and publication. What is the safest preparation?
+
+- A. One prompt that includes every requirement
+- B. Separate analysis, drafting, review, and publication into explicit stages
+- C. Ask the model to decide which steps are necessary
+- D. Use a high-temperature setting for creativity
+
+<details><summary>Answer and rationale</summary>
+
+**B.** Stages create checkpoints and keep an accountable decision at the correct boundary. A mega-prompt (A) hides failures, model discretion (C) weakens control, and temperature (D) is not the main problem.
+
+</details>
+
+**45. Troubleshooting and Optimization.** A workflow is technically fast but employees repeatedly reformat every result. What is the first improvement to test?
+
+- A. A longer model prompt
+- B. An explicit output format and one realistic example
+- C. A larger model
+- D. A ban on manual review
+
+<details><summary>Answer and rationale</summary>
+
+**B.** Repeated downstream reformatting is an output-specification problem. An example makes the format observable and checkable; larger models (C) and longer prompts (A) may not address presentation, and removing review (D) creates risk.
+
+</details>
+
+---
+
+These questions are the maintainer's original work for self-assessment. [Study guide](README.md) · [Study notes](notes.md) · [Mock exam](mock-exam-1.md) · [Repository index](README.md)
