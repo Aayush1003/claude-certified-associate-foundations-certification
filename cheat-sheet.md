@@ -2,9 +2,7 @@
 
 Everything worth holding in your head the hour before the exam, on one page. Facts come from the [official exam guide](exam-guide.pdf); the rules of thumb are the maintainer's, distilled from the official rationales.
 
-[![Claude Certified Associate – Foundations cheat sheet: exam facts, domain weights, and the rules that decide questions](../.github/assets/cheat-sheet-associate-foundations.png)](../.github/assets/cheat-sheet-associate-foundations.png "View this cheat sheet at full size")
-
-Save or share the card above; the full sheet follows.
+The full sheet follows.
 https://claude-foundations-practice-soham.rohitdan.chatgpt.site/
 
 ## The exam
@@ -101,4 +99,4 @@ Skip it and keep moving. The blueprint is finite and the items are independent; 
 
 ---
 
-Facts last verified against the official sources on 2026-08-27. [Study guide](README.md) · [Notes](notes.md) · [Practice questions](practice-questions.md) · [Mock exam](mock-exam-1.md) · [Repository index](../README.md)
+Repository review updated 2026-12-25. [Study guide](README.md) · [Notes](notes.md) · [Practice questions](practice-questions.md) · [Mock exam](mock-exam-1.md) · [Repository index](README.md)

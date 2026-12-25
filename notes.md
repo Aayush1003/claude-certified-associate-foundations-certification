@@ -67,4 +67,4 @@ Facts worth having instantly available on exam day: 60 questions, 120 minutes, 7
 
 ---
 
-These notes are the maintainer's own summary and carry no official standing. [Study guide](README.md) · [Repository index](../README.md)
+These notes are the maintainer's own summary and carry no official standing. Repository review updated 2026-12-25. [Study guide](README.md) · [Repository index](README.md)
